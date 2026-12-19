@@ -1,0 +1,16 @@
+{
+  "name": "Face B",
+  "short_name": "Face B",
+  "description": "Atelier de pochettes pour vinyle 33 tours",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2573f",
+  "theme_color": "#f2573f",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
